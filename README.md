@@ -42,3 +42,5 @@ Currently solving complex <b>Agentic AI problems</b> and building autonomous mul
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AkilLabs&label=Profile%20views&color=FF4C4C&style=flat-square" alt="Profile views" />
 </p>
+
+[![AkilLabs' GitHub stats](https://gitshine.com/card/AkilLabs)](https://gitshine.com/stats/AkilLabs)
