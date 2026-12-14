@@ -33,14 +33,4 @@ Currently solving complex <b>Agentic AI problems</b> and building autonomous mul
 
 ---
 
-<div align="center">
-  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=AkilLabs&theme=transparent&hide_border=true&ring=FF4C4C&fire=FF4C4C&currStreakLabel=808080&sideLabels=808080&dates=808080&currStreakNum=FF4C4C&sideNums=FF4C4C&v=20261119-2"
-       height="145"
-       alt="AkilLabs GitHub contribution streak" />
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AkilLabs&label=Profile%20views&color=FF4C4C&style=flat-square" alt="Profile views" />
-</p>
-
 [![AkilLabs' GitHub stats](https://gitshine.com/card/AkilLabs)](https://gitshine.com/stats/AkilLabs)
